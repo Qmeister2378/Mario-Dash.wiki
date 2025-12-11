@@ -1,0 +1,3 @@
+This project is a reaction-based FPGA game that is an inspiration of Mario that runs across a path
+represented by a VGA display. The player must press three keys to make the character move around preset lava pits/water pits, avoid collision blocks and attacking enemy that appear at specific positions. There will be lava approaching
+slowly towards the player that they have to get away from. If the player fails to avoid the lava/water, the lava approaching or projectile shots from the enemy, the game ends. The design uses a finite state machine and logic to manage movement, jumping, collision detection, platform creation, and game-over states.
