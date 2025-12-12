@@ -6,4 +6,5 @@
 
 **vga_driver_memory** handles all on-screen rendering for the game. This module determines the color of each pixel based on the game state. It draws the player sprite, platforms, lava, enemies, projectiles, goals, and background for each level.
 
-**vga_driver** 
+**vga_driver** implements timing synchronization. 
+idk
