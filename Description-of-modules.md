@@ -4,6 +4,12 @@
 
 **player_physics** controls the player’s movement and physics. It updates the player’s position based on input, gravity, and collision signals, handling walking, jumping, falling, and landing.
 
+**platform_collision** 
+
+**lava_controller**
+
+**enimy_controller**
+
 **vga_driver_memory** handles all on-screen rendering for the game. This module determines the color of each pixel based on the game state. It draws the player sprite, platforms, lava, enemies, projectiles, goals, and background for each level.
 
 **vga_driver** implements timing synchronization. 
