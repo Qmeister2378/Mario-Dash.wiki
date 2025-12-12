@@ -1,0 +1,1 @@
+[Character Creation Link](https://projectf.io/posts/hardware-sprites/)
