@@ -1,6 +1,6 @@
 This project implements a classic 2D platformer game, similar to Mario, where the player navigates predefined levels and avoids danger.
  
-###Things to Consider:
+##Things to Consider:
 The player moves horizontally and jumps across platforms. Movement, physics, and collision are managed by dedicated hardware modules (player_physics, platform_collision).
 
 Hazards: The game includes two primary hazards: ground lava/water pits and a dynamic, accelerating lava wall (lava_controller) that pushes the player forward.
