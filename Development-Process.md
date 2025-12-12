@@ -1,7 +1,7 @@
 # Background Info
 This project implements a classic 2D platformer game, similar to Mario, where the player navigates predefined levels and avoids danger.
  
-## Things to consider
+### Things to consider
 
 The player moves horizontally and jumps across platforms. Movement, physics, and collision are managed by dedicated hardware modules (player_physics, platform_collision).
 
@@ -9,7 +9,7 @@ Hazards: The game includes two primary hazards: ground lava/water pits and a dyn
 
 Game State: The top-level module (platformer_top) uses a Finite State Machine (FSM) to handle transitions between S_RUNNING, S_GAME_OVER, and S_WIN.
 
-## Game Tick Synchronization
+### Game Tick Synchronization
 
 Since the game logic runs on high-speed hardware clock (e.g., 50 MHz), movement and physics must be synchronized to a human-perceptible frame rate.
 
@@ -19,7 +19,7 @@ localparam TICK_DIV_MAX = 20'd833333; (50,000,000/60≈833,333).
 
 Purpose: All dynamic components (player_physics, lava_controller, enemy_controller) update their positions only when game_tick is asserted. This ensures consistent physics and framerate regardless of the main clock speed.
 
-## Collision Detection and Resolution
+### Collision Detection and Resolution
 
 The game uses combinational logic in the platform_collision module to instantly determine the player's relationship to the environment.
 
@@ -29,7 +29,7 @@ Support: The logic identifies the highest platform (support_y) underneath the pl
 
 Hazards: The in_lava output summarizes all death conditions: touching the static lava/water pits, contacting the rising lava band (lava_height), or colliding with the moving side wall (hit_lava_wall).
 
-## VGA Controller Module
+### VGA Controller Module
 
 The game renders all visual elements onto the screen via a standard VGA output.
 
