@@ -23,11 +23,11 @@ Purpose: All dynamic components (player_physics, lava_controller, enemy_controll
 
 The game uses combinational logic in the platform_collision module to instantly determine the player's relationship to the environment.
 
-Collision Method: The system uses Axis-Aligned Bounding Box (AABB) collision detection.
+Collision Method: The system uses Axis-Aligned Bounding Box collision detection.
 
 Support: The logic identifies the highest platform (support_y) underneath the player's feet, allowing the player_physics module to correctly resolve landing and standing.
 
-Hazards: The in_lava output summarizes all death conditions: touching the static lava/water pits, contacting the rising lava band (lava_height), or colliding with the moving side wall (hit_lava_wall).
+Hazards: The in_lava output summarizes all death conditions that include touching the lava/water pits, contacting the rising lava, or colliding with the moving side wall that approaches in the first level.
 
 ### VGA Controller Module
 
