@@ -33,8 +33,11 @@ Collision Method: The system uses Axis-Aligned Bounding Box collision detection.
 Support: The logic identifies the highest platform (support_y) underneath the player's feet, allowing the player_physics module to correctly resolve landing and standing.
 
 Hazards: The in_lava output summarizes all death conditions that include touching the lava/water pits, contacting the rising lava, or colliding with the moving side wall that approaches in the first level.
-<img width="652" height="483" alt="image" src="https://github.com/user-attachments/assets/439f6413-dc9a-4833-9455-9dec14733c56" />
-<img width="500" height="393" alt="Screenshot 2025-12-12 203213" src="https://github.com/user-attachments/assets/1d947e8c-e885-456d-961e-78825ecbe21b" />
+<img width="500" height="379" alt="Screenshot 2025-12-12 203453" src="https://github.com/user-attachments/assets/ea60b286-4781-46cb-b9d5-c35c962058b7" />
+<img width="448" height="408" alt="image" src="https://github.com/user-attachments/assets/bcfaa6d0-ebda-4423-9ab7-9ed847ac4165" />
+<img width="500" height="393" alt="Screenshot 2025-12-12 203213" src="https://github.com/user-attachments/assets/1d947e8c-e885-456d-961e-78825ecbe21b" /> 
+
+
 
 
 
