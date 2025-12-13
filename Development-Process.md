@@ -26,7 +26,7 @@ Purpose: All dynamic components (player_physics, lava_controller, enemy_controll
 
 ### Collision Detection and Resolution
 
-The game uses combinational logic in the platform_collision module to instantly determine the player's relationship to the environment.
+The game uses combinational logic in the platform_collision module to instantly determine the player's relationship to the environment. All platforms have top, right, bottom, and left bounds.
 
 Collision Method: The system uses Axis-Aligned Bounding Box collision detection.
 
