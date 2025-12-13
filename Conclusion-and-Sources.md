@@ -1,8 +1,8 @@
 # Conclusion
 
-The Mario-Dash project represents a successful hardware implementation of a 2D platformer in Verilog HDL. The development of the player physics module highlighted several crucial challenges when designing complex systems in hardware description languages. The execution in Verilog, where all combinatorial blocks are continuously evaluated, was a primary source of debugging difficulty. 
+The Mario Dash project represents a successful hardware implementation of a 2D platformer in Verilog HDL. The development of the player physics module highlighted several crucial challenges when designing complex systems when it comes to implementing left, right and jumping feature. The execution in Verilog, where all combinatorial blocks are continuously evaluated, was a primary source of debugging difficulty. 
 
-Vertical Movement:
+Vertical Movement + Jump:
 ![IMG_0117](https://github.com/user-attachments/assets/56067c33-f30e-46f4-bbfb-f11aae15b1b0)
 
 
