@@ -33,11 +33,15 @@ Collision Method: The system uses Axis-Aligned Bounding Box collision detection.
 Support: The logic identifies the highest platform (support_y) underneath the player's feet, allowing the player_physics module to correctly resolve landing and standing.
 
 Hazards: The in_lava output summarizes all death conditions that include touching the lava/water pits, contacting the rising lava, or colliding with the moving side wall that approaches in the first level.
-
 <img width="400" height="314" alt="Screenshot 2025-12-12 203213" src="https://github.com/user-attachments/assets/a1b39705-3251-4198-af71-7e24c68e8a20" />
 <img width="400" height="303" alt="Screenshot 2025-12-12 203453" src="https://github.com/user-attachments/assets/2a688159-996d-47fd-946d-ddf4900279b5" />
 <img width="400" height="364" alt="Screenshot 2025-12-12 203603" src="https://github.com/user-attachments/assets/351a5518-2056-49a8-a3f8-e2284a65018a" />
 <img width="939" height="197" alt="image" src="https://github.com/user-attachments/assets/e95c7524-f091-4d4e-bd16-6ed59faf36cb" />
+
+The hit_enemy output in the enemy_controller module is the death condition of either coming into contact with the enemy(not possible in how our level is designed) or getting hit by a projectile, only possible on the second level.
+<img width="400" height="351" alt="Screenshot 2025-12-12 230818" src="https://github.com/user-attachments/assets/a9dfacf4-5424-46cb-9b9d-ce7d05c534f8" />
+<img width="721" height="426" alt="image" src="https://github.com/user-attachments/assets/952c7ec0-a77b-4904-83de-06f6b54f7e25" />
+
 
 
 ### VGA Controller Module
