@@ -2,6 +2,13 @@
 
 The Mario-Dash project represents a successful hardware implementation of a 2D platformer in Verilog HDL. The development of the player physics module highlighted several crucial challenges when designing complex systems in hardware description languages. The execution in Verilog, where all combinatorial blocks are continuously evaluated, was a primary source of debugging difficulty. 
 
+Vertical Movement:
+![IMG_0117](https://github.com/user-attachments/assets/56067c33-f30e-46f4-bbfb-f11aae15b1b0)
+
+
+
+Horizontal Movement:
+![IMG_0118](https://github.com/user-attachments/assets/709ddc89-f863-4462-a211-e09ee547a1cb)
 
 
 
