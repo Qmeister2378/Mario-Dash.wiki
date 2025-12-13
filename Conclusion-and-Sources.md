@@ -1,6 +1,11 @@
 # Conclusion
 
-The Mario Dash project represents a successful hardware implementation of a 2D platformer, leveraging a highly synchronous architecture in Verilog HDL.
+The Mario-Dash project represents a successful hardware implementation of a 2D platformer in Verilog HDL. The development of the player physics module highlighted several crucial challenges when designing complex systems in hardware description languages. The execution in Verilog, where all combinatorial blocks are continuously evaluated, was a primary source of debugging difficulty. 
+
+
+
+
+Furthermore, the designs use of dedicated registers and counters to manage sequential operations, reflecting the absence of traditional style of software. Ultimately, the project expressed the need for the Finite State Machine for a simple structure, which is essential for translating gameplay requirements into proper logic that correctly operates the player's movement and interactions.
 
 # Citations
 [Character Creation Link](https://projectf.io/posts/hardware-sprites/)
