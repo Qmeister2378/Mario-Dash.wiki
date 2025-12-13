@@ -36,9 +36,7 @@ Hazards: The in_lava output summarizes all death conditions that include touchin
 
 <img width="400" height="314" alt="Screenshot 2025-12-12 203213" src="https://github.com/user-attachments/assets/a1b39705-3251-4198-af71-7e24c68e8a20" />
 <img width="400" height="303" alt="Screenshot 2025-12-12 203453" src="https://github.com/user-attachments/assets/2a688159-996d-47fd-946d-ddf4900279b5" />
-<img width="400" height="303" alt="Screenshot 2025-12-12 203453" src="https://github.com/user-attachments/assets/55c49224-d827-45d4-bf37-85149a39f92c" />
-
-
+<img width="400" height="364" alt="Screenshot 2025-12-12 203603" src="https://github.com/user-attachments/assets/351a5518-2056-49a8-a3f8-e2284a65018a" />
 
 ### VGA Controller Module
 
