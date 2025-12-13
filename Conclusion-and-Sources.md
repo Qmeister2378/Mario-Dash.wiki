@@ -18,4 +18,4 @@ Furthermore, the designs use of dedicated registers and counters to manage seque
 [Character Creation Link](https://projectf.io/posts/hardware-sprites/)
 
 
-VGA driver modules from Dr. Peter Jamieson: 
+VGA driver modules from Dr. Peter Jamieson: [Link to Canvas folder for ECE 287](https://miamioh.instructure.com/courses/237581/files/folder/PROJECT)
